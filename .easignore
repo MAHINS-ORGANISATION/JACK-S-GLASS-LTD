@@ -1,0 +1,23 @@
+# Prevent local IDE/runtime artifacts from entering EAS archives
+.cursor/
+.vscode/
+.idea/
+
+# Socket and lock files
+*.sock
+*.socket
+*.lock
+
+# Local build/dev artifacts
+.expo/
+dist/
+web-build/
+node_modules/
+coverage/
+*.log
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# OS junk
+.DS_Store
